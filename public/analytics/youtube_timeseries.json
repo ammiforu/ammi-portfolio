@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-19T13:15:16.445763+00:00",
-  "total_days": 131,
+  "updated_at": "2026-12-20T11:30:41.508970+00:00",
+  "total_days": 132,
   "history": [
     {
       "date": "2026-08-10",
@@ -1175,11 +1175,20 @@
     {
       "date": "2026-12-19",
       "subscribers": 1880,
-      "total_views": 718682,
-      "weekly_views": 4045,
-      "weekly_watch_hours": 41.8,
-      "monthly_views": 21475,
+      "total_views": 718857,
+      "weekly_views": 4771,
+      "weekly_watch_hours": 47.8,
+      "monthly_views": 22201,
       "displayDate": "Dec 19"
+    },
+    {
+      "date": "2026-12-20",
+      "subscribers": 1880,
+      "total_views": 719198,
+      "weekly_views": 3879,
+      "weekly_watch_hours": 39.3,
+      "monthly_views": 21198,
+      "displayDate": "Dec 20"
     }
   ]
 }
